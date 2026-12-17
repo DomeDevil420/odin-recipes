@@ -1,0 +1,54 @@
+body {
+    background-color: #f4e9d8;
+    text-align: center;
+    color: #3b2a1a;
+}
+
+img {
+    width: 300px;
+    max-width: 100%;
+    margin: 20px;
+}
+
+a {
+    color: #5c3a1e;
+    font-size: 1.3rem;
+    display: inline-block;
+    margin: 15px;
+    padding: 10px;
+}
+
+h1,h2 {
+    color: #5c3a1e;
+}
+
+p {
+    margin: 30px;
+}
+
+.ingredients li {
+    margin: 10px;
+}
+
+.steps li {
+    margin: 20px;
+}
+
+.recipes-sign {
+    width: 400px;
+    max-width: 100%;
+}
+
+.recipes-sign-link {
+    margin: 0;
+    padding: 0;
+}
+.steps {
+    text-align: left;
+}
+
+.ingredients {
+    list-style: none;
+    padding: 0;
+}
+
