@@ -54,3 +54,7 @@ p {
     padding: 0;
 }
 
+#index {
+    list-style: none;
+    padding: 0;
+}
